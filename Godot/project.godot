@@ -1,0 +1,170 @@
+config_version=5
+
+[application]
+config/icon="res://shrine.png"
+config/windows_native_icon="res://shrine.ico"
+config/name="博麗神社 · 花影"
+run/main_scene="res://Opening.tscn"
+boot_splash/show_image=false
+boot_splash/bg_color=Color(0.031,0.055,0.051,1)
+config/features=PackedStringArray("4.8", "Forward Plus")
+
+[display]
+window/size/viewport_width=2560
+window/size/viewport_height=1440
+window/stretch/mode="viewport"
+window/size/window_width_override=1920
+window/size/window_height_override=1080
+
+[physics]
+common/physics_interpolation=true
+
+[rendering]
+limits/global_shader_variables/buffer_size=131072
+renderer/rendering_method="forward_plus"
+renderer/rendering_method.mobile="gl_compatibility"
+scaling_3d/scale=1.0
+anti_aliasing/quality/msaa_3d=2
+anti_aliasing/quality/use_taa=false
+anti_aliasing/quality/use_debanding=true
+anti_aliasing/quality/screen_space_aa=1
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=4
+lights_and_shadows/directional_shadow/size=4096
+lights_and_shadows/contact_shadow/enabled=true
+lights_and_shadows/contact_shadow/shadow_length=1
+lights_and_shadows/contact_shadow/surface_thickness=0.016
+lights_and_shadows/positional_shadow/soft_shadow_filter_quality=3
+textures/default_filters/anisotropic_filtering_level=3
+environment/ssao/quality=2
+environment/ssao/half_size=true
+environment/ssil/quality=2
+environment/ssil/half_size=true
+environment/screen_space_reflection/half_size=true
+environment/volumetric_fog/volume_size=64
+environment/volumetric_fog/volume_depth=64
+camera/depth_of_field/depth_of_field_bokeh_quality=3
+camera/depth_of_field/depth_of_field_bokeh_shape=2
+
+[shader_globals]
+
+foliage_wind={
+"type": "float",
+"value": 1.0
+}
+
+walk_eye={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+
+omote_art={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+kozue_art={
+"type": "vec2",
+"value": Vector2(0, 0)
+}
+hk_art={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+hk_fx={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+
+
+backtrail_sockets={"type":"sampler2D","value":"res://assets/backtrail-sockets.png"}
+
+nte_noon_mix={
+"type": "float",
+"value": 0.0
+}
+rain_classic_mix={
+"type": "float",
+"value": 0.0
+}
+anime_court_mix={
+"type": "float",
+"value": 0.0
+}
+cloud_density_fbm={"type":"sampler2D","value":"res://assets/cloud-density-fbm.png"}
+meadow_body={"type":"vec4","value":Vector4(0,-1000,0,0)}
+echo_rect={"type":"vec4","value":Vector4(1,1,-1,-1)}
+echo_impression={"type":"sampler2D","value":""}
+snow_rect={"type":"vec4","value":Vector4(1,1,-1,-1)}
+snow_impression={"type":"sampler2D","value":""}
+horizon_scatter={"type": "vec4", "value": Vector4(0.25,0.48,0.73,0)}
+ridge_light={"type": "vec4", "value": Vector4(1.0,0.92,0.78,0)}
+
+rider_shelter={
+"type": "float",
+"value": 0.0
+}
+
+petal_ground_fraction={
+"type": "float",
+"value": 0.25
+}
+
+cinema_strength={
+"type": "float",
+"value": 0.0
+}
+
+
+realistic_mix={
+"type": "float",
+"value": 1.0
+}
+
+meadow_foot_l={
+"type": "vec4",
+"value": Vector4(0, -1000, 0, 0)
+}
+meadow_foot_r={
+"type": "vec4",
+"value": Vector4(0, -1000, 0, 0)
+}
+meadow_clock={
+"type": "float",
+"value": 0.0
+}
+meadow_bounds={
+"type": "vec4",
+"value": Vector4(1, 1, -1, -1)
+}
+
+courtyard_fill={
+"type": "vec3",
+"value": Vector3(0.38, 0.52, 0.66)
+}
+garden_sun={
+"type": "vec3",
+"value": Vector3(-0.43, 0.89, 0.16)
+}
+river_clip={
+"type": "float",
+"value": 0.0
+}
+shrine_waterline={
+"type": "float",
+"value": -15.0
+}
+shrine_weather={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+
+ko_andesite_ao={"type":"sampler2D","value":"res://assets/kozue/ko-andesite-ao.png"}
+
+ko_andesite_normal={"type":"sampler2D","value":"res://assets/kozue/ko-andesite-normal.png"}
+
+ko_cambium_ao={"type":"sampler2D","value":"res://assets/kozue/ko-cambium-ao.png"}
+
+ko_cambium_normal={"type":"sampler2D","value":"res://assets/kozue/ko-cambium-normal.png"}
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/kozue_export/plugin.cfg")

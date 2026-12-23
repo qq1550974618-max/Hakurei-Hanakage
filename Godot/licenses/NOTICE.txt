@@ -1,0 +1,4 @@
+博麗神社 · 花影
+本作是东方 Project 的非官方二次创作。原作及角色设定归上海爱丽丝幻乐团所有。
+本项目原创代码按 MIT 许可证发布。第三方素材和原作相关权利仍归各自权利人。
+Godot Engine  https://godotengine.org/license/
